@@ -6,7 +6,6 @@ export default function AvisClients() {
       {/* Halos décoratifs */}
       <div className="pointer-events-none absolute -right-24 top-10 h-64 w-64 rounded-full bg-rose/10 blur-3xl" aria-hidden="true" />
 
-
       <div className="relative mx-auto max-w-5xl">
         <div className="mx-auto mb-14 max-w-2xl text-center">
           <p className="tracking-[0.6em] text-rose" aria-hidden="true">✿ ❀ ✿</p>

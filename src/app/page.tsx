@@ -8,7 +8,7 @@ import Faq from "@/components/Faq";
 import Footer from "@/components/Footer";
 import AvisClients from "@/components/AvisClients";
 import ZoneIntervention from "@/components/ZoneIntervention";
-
+import BeforeAfter from "@/components/BeforeAfter";
 
 export default function Home() {
   return (
@@ -21,6 +21,7 @@ export default function Home() {
         <Services />
         <ZoneIntervention />
         <AvisClients />
+        <BeforeAfter />
         <Faq />
         <Contact />
       </main>
